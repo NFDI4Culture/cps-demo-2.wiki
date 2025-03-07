@@ -3,6 +3,17 @@
 ## User Guide
 
 ### Setup
+
+This includes the following:
+
+1. Use the suppied template to create a publication Git repository on GitHub
+1. Loading the Git repository into a cloud development environment - a 2 to 32 core online computer, a Virtual Machine (VM) with an Integrated Development Environement (IDE) 
+1. Edit and render Quarto publication rendering software
+1. Run a Jupyter Notebook
+1. Make a GitHub edit
+1. Turn on the publication website on GitHub
+
+#### Step-by-step guide
   
 * Forking: https://github.com/NFDI4Culture/section-notebook
 * Fork to a new location.
