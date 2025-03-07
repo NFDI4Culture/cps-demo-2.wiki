@@ -1,23 +1,25 @@
 # User Guide: Publication template
 
-_A Computational Publication Service template - Demo #2_
+_A Computational Publication Service (CPS) template - Demo #2_
 
 ### Environment setup
 
 This includes the following:
 
-1. Use the suppied template to create a publication Git repository on GitHub
+1. Use the suppied CPS template to create a publication repository on GitHub
 1. Loading the Git repository into a cloud development environment - a 2 core online computer, a Virtual Machine (VM) with an Integrated Development Environement (IDE) 
-1. Edit and render Quarto publication rendering software
+1. Configure the Quarto publication rendering software
 1. Run a Jupyter Notebook
-1. Make a GitHub edit
+1. Make a GitHub 'commit and push'
 1. Turn on the publication website on GitHub
 
 #### Step-by-step guide
-  
-* Use the following template: https://github.com/NFDI4Culture/cps-demo-2
+
+**Create GitHub repository**
+
+* Use the template: https://github.com/NFDI4Culture/cps-demo-2
   * Select: Use this template > Create new repository
-  * Choose where to store (owner), repository name, and add description. Keep public.
+  * Choose where to store (Owner), set repository name, and add description. Set as public.
 
 * Turn on website (GitHub Pages)
 * Settings > Pages > main > docs > save. Nav to top level > code.
