@@ -15,15 +15,18 @@ This includes the following:
 
 #### Step-by-step guide
 
-**Create GitHub repository**
+##### Create GitHub repository
 
 * Use the template: https://github.com/NFDI4Culture/cps-demo-2
   * Select: Use this template > Create new repository
   * Choose where to store (Owner), set repository name, and add description. Set as public.
 
-* Turn on website (GitHub Pages)
-* Settings > Pages > main > docs > save. Nav to top level > code.
-* About: Website > Set to ‘Use your GitHub Pages website’
+##### Turn on website (GitHub Pages)
+
+* Navigate to your repository. In the top menu select: Settings. 
+  * Then in settings in the left menu select: Pages. In the main page under 'Build and deployment' change the following settings 1. Source: Set to 'Deploy from a branch', and; 2. Under 'branch' set to 'main' '/docs' > and save.
+* Turn on the new repository web address in the repos About info. Return to the repository main page - Click 'Code' in top menu.
+  * To the right of the page click the 'cog wheel' symbol. Check the box ‘Use your GitHub Pages website’ and your website address will appear.
 
 * Setup ‘Codespace’
 * Edit Codespace button in Readme.md, change from the existing repository name to your new forked repository name and save:
