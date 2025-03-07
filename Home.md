@@ -1,13 +1,13 @@
-# Publication demo and template
+# User Guide: Publication template
 
-## User Guide
+_A Computational Publication Service template - Demo #2_
 
-### Setup
+### Environment setup
 
 This includes the following:
 
 1. Use the suppied template to create a publication Git repository on GitHub
-1. Loading the Git repository into a cloud development environment - a 2 to 32 core online computer, a Virtual Machine (VM) with an Integrated Development Environement (IDE) 
+1. Loading the Git repository into a cloud development environment - a 2 core online computer, a Virtual Machine (VM) with an Integrated Development Environement (IDE) 
 1. Edit and render Quarto publication rendering software
 1. Run a Jupyter Notebook
 1. Make a GitHub edit
@@ -15,12 +15,14 @@ This includes the following:
 
 #### Step-by-step guide
   
-* Forking: https://github.com/NFDI4Culture/section-notebook
-* Fork to a new location.
-* Rename.
-* Setup Pages
+* Use the following template: https://github.com/NFDI4Culture/cps-demo-2
+  * Select: Use this template > Create new repository
+  * Choose where to store (owner), repository name, and add description. Keep public.
+
+* Turn on website (GitHub Pages)
 * Settings > Pages > main > docs > save. Nav to top level > code.
 * About: Website > Set to ‘Use your GitHub Pages website’
+
 * Setup ‘Codespace’
 * Edit Codespace button in Readme.md, change from the existing repository name to your new forked repository name and save:
 * https://github.com/NFDI4Culture/section-notebook
@@ -29,9 +31,11 @@ This includes the following:
 * See your codespaces here: https://github.com/codespaces 
 * Note: When you come to use your Codespace again you need to resume the existing Codespace.
 * Closing a Codespace: Codespaces close on their own after a default period of inactivity or select bottom left: Codespace > in Command Window - top middle > Stop Current Codespace. The Codespace will close down. Then back navigate to your repo.
+
 * Run a Notebook to load Python.
 * Select section.ipynb 
 * This will bring up an option to select which Python to run in the top middle command menu. Select Python > Use recommended.
+
 * Configure Quarto repo address
 * Got to and edit: _quarto.yml
 * Line 15: Add your repo URL
@@ -41,6 +45,7 @@ This includes the following:
 * quarto check
 * quarto render
 * quarto preview
+
 * Push back to the repo
 * Go to the Source Control menu - left
 * Add a message and select: Commit and Push > you will be prompted to Stage - say yes to all.
