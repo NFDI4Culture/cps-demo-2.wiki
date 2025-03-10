@@ -6,6 +6,8 @@ _A Computational Publication Service (CPS) template - Demo #2_
 
 < Diagram: Schematic of the workflow >
 
+< Needs video and screenshots >
+
 ## Environment setup
 
 This includes the following:
