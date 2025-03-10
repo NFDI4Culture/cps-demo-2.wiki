@@ -42,12 +42,26 @@ GitHub Codespace provides you with an online vritual machine (VM) and integrated
 
 * In your repo click on the **'Open in GitHub Codespace'** button on the README.md file. 
    * This will take you to https://github.com/codespaces/ 
-   * Click New Codespace button > Select your respoitory > Click 'Create codespace' - your codespace is now created and will launch.
-* View your codespaces here. This is where you can restart or manage codespaces: https://github.com/codespaces | The button on your README.md will take you here.
-   * Note: When you come to use your Codespace again you need to resume the existing Codespace.
+   * Click New Codespace button > Select your respoitory > Click 'Create codespace' - your codespace is now created and will launch. You can now move to the next step.
+
+* **Note:** 
+   * View your codespaces here. This is where you can restart or manage codespaces: https://github.com/codespaces | The button on your README.md will take you here.
+   * When you come to use your Codespace again you need to resume the existing Codespace.
    * **Closing a Codespace:** Codespaces close on their own after a default period of inactivity or select bottom left: Codespace > in Command Window - top middle > Stop Current Codespace. The Codespace will close down. Then back navigate to your repo.
 
+### Edit publication and make a Github commit and push
 
+Working in your Codespace.
+
+* Configure repo address
+   * Got to and edit: _quarto.yml
+   * Add your repo URL. 
+* Note: Codespace autosaves, so you don’t need to save like on your local machine.
+* Quarto render: 
+* Use three Quarto commands, run in this order in the Terminal and follow the prompts.
+* quarto check
+* quarto render
+* quarto preview
 * Run a Notebook to load Python.
 * Select section.ipynb 
 * This will bring up an option to select which Python to run in the top middle command menu. Select Python > Use recommended.
