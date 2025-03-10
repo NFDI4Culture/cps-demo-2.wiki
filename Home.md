@@ -49,39 +49,29 @@ GitHub Codespace provides you with an online vritual machine (VM) and integrated
    * When you come to use your Codespace again you need to resume the existing Codespace.
    * **Closing a Codespace:** Codespaces close on their own after a default period of inactivity or select bottom left: Codespace > in Command Window - top middle > Stop Current Codespace. The Codespace will close down. Then back navigate to your repo.
 
-### Edit publication and make a Github commit and push
+### Edit make a Github commit 
+
+Here there are three steps: Edit, render multi-format, and GitHub commit.
 
 Working in your Codespace.
 
-* Configure repo address
+* Edit repo address
    * Got to and edit: _quarto.yml
-   * Add your repo URL. 
-* Note: Codespace autosaves, so you don’t need to save like on your local machine.
-* Quarto render: 
-* Use three Quarto commands, run in this order in the Terminal and follow the prompts.
-* quarto check
-* quarto render
-* quarto preview
-* Run a Notebook to load Python.
-* Select section.ipynb 
-* This will bring up an option to select which Python to run in the top middle command menu. Select Python > Use recommended.
-
-* Configure Quarto repo address
-* Got to and edit: _quarto.yml
-* Line 15: Add your repo URL
-* Note: Codespace autosaves, so you don’t need to save like on your local machine.
-* Quarto render: 
-* Use three Quarto commands, run in this order in the Terminal and follow the prompts.
-* quarto check
-* quarto render
-* quarto preview
-
-* Push back to the repo
-* Go to the Source Control menu - left
-* Add a message and select: Commit and Push > you will be prompted to Stage - say yes to all.
-* Say no to the periodic Git fetch
-* Preview your outputs > open a new tab with your repo in it and navigate to the Pages link. 
-* Close Codespace: as noted above.
+   * Add your repo URL on the line `repo-url: https://github.com/` 
+     * **Note:** Codespace autosaves, so you don’t need to save like on your local machine.
+* Quarto render: Quarto is the multi-format render engine software iused in the project.
+   * Use three Quarto commands, run in this order in the Terminal and follow the prompts.
+     * quarto check
+     * quarto render
+     * quarto preview
+   * In the Terminal window at the bottom of your IDE type `quarto render` this will create the following outputs: Web, PDF, and DOCX. To preview your project type `quarto preview`, this will prompt you to open a browser window.
+* GitHub commit
+   * Push back to the repo
+   * Go to the Source Control menu - left
+   * Add a message and select: Commit and Push > you will be prompted to Stage - say yes to all.
+   * Say no to the periodic Git fetch
+   * Preview your outputs > open a new tab with your repo in it and navigate to the Pages link. 
+   * When finished you can close Codespace: as noted above or let it auto-close.
 
 You're all setup - congrats!
 
