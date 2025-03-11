@@ -14,7 +14,7 @@ This includes the following:
 
 < Mermaid Diagram insert >
 
-1. Use the suppied CPS template to create a publication repository on GitHub
+1. Use the supplied CPS template to create a publication repository on GitHub
 1. Loading the Git repository into a cloud development environment - a 2 core online computer, a Virtual Machine (VM) with an Integrated Development Environement (IDE) 
 1. Configure the Quarto publication rendering software
 1. Run a Jupyter Notebook
@@ -44,7 +44,7 @@ GitHub Codespace provides you with an online vritual machine (VM) and integrated
 
 * In your repo click on the **'Open in GitHub Codespace'** button on the README.md file. 
    * This will take you to https://github.com/codespaces/ 
-   * Click New Codespace button > Select your respoitory > Click 'Create codespace' - your codespace is now created and will launch. You can now move to the next step.
+   * Click New Codespace button > Select your respository > Click 'Create codespace' - your codespace is now created and will launch. You can now move to the next step.
 
 * **Note:** 
    * View your codespaces here. This is where you can restart or manage codespaces: https://github.com/codespaces | The button on your README.md will take you here.
