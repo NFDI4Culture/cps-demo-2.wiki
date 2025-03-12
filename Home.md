@@ -4,10 +4,6 @@ _A Computational Publication Service (CPS) template - Demo #2_
 
 ## Environment setup
 
-This includes the following:
-
-< Mermaid Diagram insert >
-
 1. Use the supplied CPS template to create a publication repository on GitHub
 1. Loading the Git repository into a cloud development environment - a 2 core online computer, a Virtual Machine (VM) with an Integrated Development Environement (IDE) 
 1. Configure the Quarto publication rendering software
